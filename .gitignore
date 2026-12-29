@@ -1,0 +1,44 @@
+# Build outputs
+build/
+out/
+/compile_commands.json
+CMakeUserPresets.json
+
+# Local model weights, caches, and run artifacts
+artifacts/
+hf_cache/
+.cache/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+!tests/fixtures/**/*.bin
+
+# Profiler traces
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Editor & OS (alternatively keep these in ~/.config/git/ignore)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
